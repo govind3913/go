@@ -5,7 +5,7 @@ import (
 	"sync"
 )
 
-func main() {
+func mutexDemo() {
 	var wg sync.WaitGroup
 	ch := make(chan string)
 	var mutex sync.Mutex
@@ -25,9 +25,8 @@ func main() {
 
 				if err == nil {
 					file.WriteString("the Data from the Channel is: " + inputDataFromChannel + "\n\n")
+					file.Close()
 				}
-
-				file.Close()
 				wg.Done()
 
 				mutex.Unlock()

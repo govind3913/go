@@ -21,7 +21,7 @@ func mapoperations() {
 		for iterateKey, _ := range key {
 			fmt.Println(iterateKey)
 		}
-		fmt.Printf("the value for key %s, is given here %d", key, value)
+		fmt.Printf("the value for key %v, is given here %s", key, value)
 	}
 	dataMap["mayank"] = 10
 	dataMap["anshul"] = 100

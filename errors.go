@@ -8,11 +8,11 @@ import "fmt"
 // Handling Errors coming from internal Function
 // Deffered statements (Expressions)
 
-func error() {
+func errorDemo() {
 	someFunctionCall()
 }
 
-// LIFO: 
+// LIFO:
 func someFunctionCall() {
 	defer func() {
 		fmt.Println("Function 1")

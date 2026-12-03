@@ -1,11 +1,10 @@
-
 package main
 
 import "fmt"
 
 func main3() {
 
-// Creating basic Array 
+	// Creating basic Array
 	var arrayData [3]int
 	fmt.Println(arrayData)
 	arrayData[0] = 10
@@ -23,7 +22,6 @@ func main3() {
 	cloneArray := salaryArray
 	fmt.Println(salaryArray == cloneArray)
 
-	
 	updateArrayData(&arrayData)
 	fmt.Println(arrayData)
 
@@ -31,6 +29,6 @@ func main3() {
 
 func updateArrayData(arrayInput *[3]int) {
 	(*arrayInput)[2] = 1000
-	arrayInput[1]=450
+	arrayInput[1] = 450
 
 }

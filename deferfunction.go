@@ -8,7 +8,7 @@ import (
 
 func mainfunc() {
 	numberValue := "3432"
-	value, err := strconv.Atoi(numberValue)"_"
+	value, err := strconv.Atoi(numberValue)
 
 	if err != nil {
 		fmt.Println("Error")
@@ -27,11 +27,6 @@ func mainfunc() {
 }
 
 func calculateDivision(a, b int) (int, error) {
-	
-	defer func() (int, error) {
-		return 30, nil
-	}()
-
 	if b == 0 {
 		return 0, errors.New("This is not Divisible")
 	}

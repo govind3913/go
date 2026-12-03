@@ -21,6 +21,7 @@ func getEmloyeeDataFromApi(appUrl string) []Employees {
 	response, err := http.Get(appUrl)
 
 	if err == nil {
+		defer response.Body.Close()
 		byteData, _ := io.ReadAll(response.Body)
 		marshalErr := json.Unmarshal(byteData, &employeeArray)
 		if marshalErr != nil {
